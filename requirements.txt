@@ -1,0 +1,5 @@
+python-telegram-bot==20.7
+aiohttp==3.9.3
+aiosqlite==0.20.0
+python-dotenv==1.0.1
+web3==6.15.1
